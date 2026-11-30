@@ -524,7 +524,7 @@ Maintained 25 November 2026. This expands ADR-001 through ADR-028. Historical va
 
 ## ADR-037: PrepVaani and transparent milestone import
 
-**Status/date:** Prepared for publication, 30 November 2026.
+**Status/date:** Published and verified privately, 30 November 2026.
 
 **Context:** User requested a suitable name, a new GitHub repository, separate uploads and dates/comments reflecting the work over time. Connected account and Git Credential Manager both identify NMaurya563. No Git repository exists in the workspace.
 

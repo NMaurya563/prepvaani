@@ -66,3 +66,5 @@ Validation: backend 15 tests; frontend 20 tests; production build. Real Docker r
 ## Publication preparation — 30 November 2026
 
 Product name is now PrepVaani — AI Placement Studio. User authorized creating a GitHub repository and milestone-wise publication. Connected account NMaurya563; private repo intended. No original Git history existed, so present-day import commits document original work periods without fabricating historical snapshots or pushes. See CHANGELOG.md and GITHUB_PUBLICATION.md for current publication status.
+
+Publication completed: private https://github.com/NMaurya563/prepvaani, main branch. Eight distinct milestone pushes and eight explanatory commit comments verified. A final documentation commit records publication metadata. See docs/publication-manifest.json. Working code passed 15 backend tests, 20 frontend tests and the production build on 30 November 2026.

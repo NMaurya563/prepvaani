@@ -1,0 +1,64 @@
+{
+  "repository": "https://github.com/NMaurya563/prepvaani",
+  "visibility": "private",
+  "import_date": "2026-11-30",
+  "history_note": "Current source imported in themes; historical work periods are not historical push timestamps.",
+  "milestones": [
+    {
+      "milestone": 1,
+      "title": "import(core): modular placement platform and secure identity",
+      "work_period": "Foundation documented 2026-10-27; current files also contain subsequent fixes.",
+      "sha": "5edfa4fb29ad17314b770323e26bda3b102098ff",
+      "comment_url": "https://github.com/NMaurya563/prepvaani/commit/5edfa4fb29ad17314b770323e26bda3b102098ff#commitcomment-212447675"
+    },
+    {
+      "milestone": 2,
+      "title": "import(research): separate adapter and scratch-model pipelines",
+      "work_period": "Foundation research documented 2026-10-27; exact original commit times unavailable.",
+      "sha": "2408eb6163a96dba22d260c3df1a65e2b46ff885",
+      "comment_url": "https://github.com/NMaurya563/prepvaani/commit/2408eb6163a96dba22d260c3df1a65e2b46ff885#commitcomment-212447677"
+    },
+    {
+      "milestone": 3,
+      "title": "import(qwen): local Qwen coaching and source acquisition",
+      "work_period": "Original work documented 2026-11-24 (H003-H004).",
+      "sha": "09d14b8b33dc3d5a7b7d76c793bb46518d65bd5d",
+      "comment_url": "https://github.com/NMaurya563/prepvaani/commit/09d14b8b33dc3d5a7b7d76c793bb46518d65bd5d#commitcomment-212447678"
+    },
+    {
+      "milestone": 4,
+      "title": "import(data): 17 category review packs and provenance",
+      "work_period": "Original expansion documented 2026-11-24 (H005-H008); includes 2026-11-25 answer-position corrections.",
+      "sha": "beb9c74bbdb316545282d28cce7627ad5abe719f",
+      "comment_url": "https://github.com/NMaurya563/prepvaani/commit/beb9c74bbdb316545282d28cce7627ad5abe719f#commitcomment-212447683"
+    },
+    {
+      "milestone": 5,
+      "title": "import(training): frozen-head laptop GPU workflow",
+      "work_period": "Design documented 2026-11-24, GPU validation completed 2026-11-25 (H009-H016).",
+      "sha": "9151ae2af749d7b8537e4ff01fb6c15442065c6b",
+      "comment_url": "https://github.com/NMaurya563/prepvaani/commit/9151ae2af749d7b8537e4ff01fb6c15442065c6b#commitcomment-212447685"
+    },
+    {
+      "milestone": 6,
+      "title": "import(validation): placement pilot and rejection evidence",
+      "work_period": "Pilot and expiry handling documented 2026-11-25 (H017-H018).",
+      "sha": "2197e7d17ac458e5ec1a78e3e40f8c72eb5e4114",
+      "comment_url": "https://github.com/NMaurya563/prepvaani/commit/2197e7d17ac458e5ec1a78e3e40f8c72eb5e4114#commitcomment-212447692"
+    },
+    {
+      "milestone": 7,
+      "title": "import(practice): voice interviews and timed coding variants",
+      "work_period": "Voice and coding work documented 2026-11-25 (H019-H020); 322 tasks include parameter variants.",
+      "sha": "7abba0af45e805311fb44528bf9c566c8b332b32",
+      "comment_url": "https://github.com/NMaurya563/prepvaani/commit/7abba0af45e805311fb44528bf9c566c8b332b32#commitcomment-212447695"
+    },
+    {
+      "milestone": 8,
+      "title": "docs(publication): PrepVaani branding and verified development timeline",
+      "work_period": "Publication and product naming performed 2026-11-30; validation tests describe actual tested scope.",
+      "sha": "50d4f5b414707f8c00bc48a909848af307936824",
+      "comment_url": "https://github.com/NMaurya563/prepvaani/commit/50d4f5b414707f8c00bc48a909848af307936824#commitcomment-212447698"
+    }
+  ]
+}
