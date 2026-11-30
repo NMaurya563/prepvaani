@@ -1,0 +1,35 @@
+.venv/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+.env
+*.db
+*.db-shm
+*.db-wal
+*.log
+data/private/
+ml/outputs/
+ml/data/
+.dev-processes.json
+.mlvenv/
+*.tsbuildinfo
+
+.gpuvenv/
+
+ml/models/
+
+ml/wheels/
+
+# Local-only input references and visual acceptance captures
+/docs/references/
+/docs/interview-preview.png
+/docs/validation/*.jpg
+/docs/validation/*.png
+# Publication tooling/cache and credentials
+.publish-local/
+.tools/
+.env.*
+!.env.example
+*.pem
+*.key
